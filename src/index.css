@@ -143,8 +143,7 @@ body::-webkit-scrollbar {
 
 .language-selector {
   position: relative;
-  flex: 0.5 1 0;
-  min-width: 0;
+  flex: 0 0 max(48px, calc((100% - 48px) / 25));
   color: #fff;
 }
 
@@ -202,7 +201,16 @@ body::-webkit-scrollbar {
 
 @media (width < 1024px) {
   .language-selector {
-    flex: 0 0 70px;
+    flex: 0 0 48px;
+  }
+
+  .language-trigger {
+    height: 48px;
+  }
+
+  .language-selector svg {
+    width: 26px;
+    height: 26px;
   }
 }
 

@@ -54,7 +54,7 @@ export default function About() {
 
     <section aria-labelledby="advisor-title">
       <h2 id="advisor-title" className="mb-6 text-3xl font-semibold">{t("advisor")}</h2>
-      <div className="flex gap-10">
+      <div className="flex lg:flex-row flex-col gap-10">
         {advisors.map((advisor) => (
           <AdvisorCard
             key={advisor.id}

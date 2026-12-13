@@ -18,7 +18,7 @@ export default function Teaching() {
 
       <section>
         <h2 className="mb-4 flex items-center gap-3 text-3xl font-semibold"><FaBookOpen aria-hidden="true" />{t("courses")}</h2>
-        <div className="flex flex-wrap gap-6">
+        <div className="flex flex-wrap justify-center lg:justify-start gap-6">
           {courses.map((item) => (
             <TeachingCard 
               key={item.id}
@@ -34,7 +34,7 @@ export default function Teaching() {
 
       <section>
         <h2 className="mb-4 flex items-center gap-3 text-3xl font-semibold"><FaMicrophone aria-hidden="true" />{t("talks")}</h2>
-        <div className="flex flex-wrap gap-6">
+        <div className="flex flex-wrap justify-center lg:justify-start gap-6">
           {talks.map((item) => (
             <TeachingCard 
               key={item.id}

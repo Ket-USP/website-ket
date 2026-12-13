@@ -11,6 +11,7 @@ import Index from "./pages/Index";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
 import Teaching from "./pages/Teaching";
+import News from "./pages/News";
 import NotFound from "./pages/NotFound";
 // import das paginas
 
@@ -30,6 +31,7 @@ const App = () => {
               <Route path="/sobre" element={<About />} />
               <Route path="/contato" element={<Contact />} />
               <Route path="/ensino" element={<Teaching />} />
+              <Route path="/noticias" element={<News />} />
               <Route path="*" element={<NotFound />} />
             </Routes>
           </Layout>

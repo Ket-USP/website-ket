@@ -10,7 +10,8 @@ export function Header() {
   return (
     <header className="backdrop-blur-md fixed w-full top-0 z-50">
       {/* Menu desktop */}
-      <div className="hidden lg:flex items-center justify-evenly">
+      <div className="flex items-center">
+        <nav aria-label={t("navigation.label")} className="flex min-w-0 flex-1 items-center">
         <NavLink href="/" isActive={location.pathname === "/"} className="brand-link">
           <img
             src={KetLogoTitle}
@@ -30,19 +31,17 @@ export function Header() {
         <NavLink href="/sobre" isActive={location.pathname === "/sobre"}>
           {t("navigation.about")}
         </NavLink>
+        <NavLink href="/noticias" isActive={location.pathname === "/noticias"}>
+          {t("navigation.news")}
+        </NavLink>
         <NavLink href="/contato" isActive={location.pathname === "/contato"}>
           {t("navigation.contact")}
         </NavLink>
+        </nav>
         <LanguageSelector />
 
       </div>
 
-      <div className="flex h-[70px] items-center justify-between bg-black/80 px-4 lg:hidden">
-        <Link to="/" aria-label="KET">
-          <img src={KetLogoTitle} alt="KET USP Logo" className="brand-logo h-[54px] w-auto" />
-        </Link>
-        <LanguageSelector />
-      </div>
     </header>
   );
 }
@@ -51,8 +50,8 @@ function NavLink({href, children, isActive, className = ""}: {href: string; chil
   return (
     <Link
       to={href}
-      className={`h-[70px] min-w-0 flex-[2] flex items-center justify-center border-[1px]
-        text-2xl font-semibold
+      className={`h-[70px] min-w-0 flex-[2] flex items-center justify-center border-[1px] px-0.5 sm:px-2
+        text-[clamp(0.55rem,2.1vw,1rem)] lg:text-2xl font-semibold
         ${isActive ? "bg-black" : ""} ${className}`}
     >
       {children}

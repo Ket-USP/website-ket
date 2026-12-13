@@ -11,13 +11,18 @@
   },
   "dependencies": {
     "@fontsource/bodoni-moda": "^5.3.1",
+    "@types/d3-geo": "^3.1.1",
     "@types/react-router": "^5.1.20",
+    "@types/topojson-client": "^3.1.5",
+    "d3-geo": "^3.1.2",
     "i18next": "^26.4.2",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
     "react-i18next": "^17.0.15",
     "react-icons": "^5.7.0",
-    "react-router-dom": "^7.18.4"
+    "react-router-dom": "^7.18.4",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.3",
