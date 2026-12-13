@@ -1,7 +1,6 @@
 import { useTranslation } from "react-i18next";
-import { GroupIntroduction } from "../components/about/GroupIntroduction";
-import { AdvisorSection } from "../components/about/AdvisorSection";
-import { MembersSection } from "../components/about/MembersSection";
+import { AdvisorCard } from "../components/about/AdvisorCard";
+import { MemberCard } from "../components/about/MemberCard";
 import { members } from "../data/members";
 
 const groupDescription = "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae sapien at justo tincidunt interdum. Integer porta, lorem eget tincidunt consequat, purus sapien facilisis justo, ut fermentum neque magna a nulla. Curabitur euismod, nisl vel egestas tincidunt, urna neque dignissim augue, vitae suscipit justo velit ac ipsum. Donec quis lacus at erat posuere volutpat. Praesent convallis libero vitae risus tincidunt, ac malesuada lectus pellentesque.";
@@ -33,9 +32,43 @@ export default function About() {
 
   return (
     <div className="mx-auto max-w-5xl space-y-14 px-4 pt-12 pb-16 md:px-8 md:pt-16">
-      <GroupIntroduction title={t("title")} description={groupDescription} />
-      <MembersSection title={t("members")} members={members} />
-      <AdvisorSection title={t("advisor")} advisors={advisors}/>
+
+      <section aria-labelledby="about-title">
+        <h1 id="about-title" className="mb-6 text-4xl font-bold">{t("title")}</h1>
+        <p className="max-w-3xl text-lg leading-relaxed text-white/80">{groupDescription}</p>
+      </section>
+
+      <section aria-labelledby="members-title">
+      <h2 id="members-title" className="mb-6 text-3xl font-semibold">{t("members")}</h2>
+      <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {members.map((member) => (
+          <MemberCard
+            key={member.id}
+            id={member.id}
+            name={member.name}
+            role={member.role}
+            photo={member.photo}
+            description={member.description}
+          />
+        ))}
+      </div>
+    </section>
+
+    <section aria-labelledby="advisor-title">
+      <h2 id="advisor-title" className="mb-6 text-3xl font-semibold">{t("advisor")}</h2>
+      <div className="flex gap-10">
+        {advisors.map((advisor) => (
+          <AdvisorCard
+            key={advisor.id}
+            id={advisor.id}
+            name={advisor.name}
+            photo={advisor.photo}          
+            description={advisor.description}
+            contacts={advisor.contacts}
+          />    
+        ))}
+      </div>
+    </section>
     </div>
   );
 }
