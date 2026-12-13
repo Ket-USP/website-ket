@@ -22,16 +22,10 @@ export function Header() {
           {t("navigation.projects")}
         </NavLink>
         <NavLink
-          href="/palestras"
-          isActive={location.pathname.startsWith("/palestras")}
+          href="/ensino"
+          isActive={location.pathname.startsWith("/ensino")}
         >
-          {t("navigation.talks")}
-        </NavLink>
-        <NavLink
-          href="/aulas"
-          isActive={location.pathname.startsWith("/aulas")}
-        >
-          {t("navigation.classes")}
+          {t("navigation.teaching")}
         </NavLink>
         <NavLink href="/sobre" isActive={location.pathname === "/sobre"}>
           {t("navigation.about")}
@@ -49,63 +43,6 @@ export function Header() {
         </Link>
         <LanguageSelector />
       </div>
-
-      {/* Ações (tema, idioma e menu mobile) */}
-      {/* <div className="flex items-center gap-2 md:gap-4">
-        <Button variant="ghost" size="icon" onClick={toggleTheme}>
-          {theme === "dark" ? <Sun size={20} /> : <Moon size={20} />}
-        </Button>
-
-        <DropdownMenu>
-          <DropdownMenuTrigger asChild>
-            <Button variant="ghost" size="icon">
-              <Globe size={20} />
-            </Button>
-          </DropdownMenuTrigger>
-          <DropdownMenuContent align="end">
-            <DropdownMenuItem
-              onClick={() => changeLanguage("pt")}
-              className={i18n.language === "pt" ? "bg-muted" : ""}
-            >
-              {t("languageSelector.pt")}
-            </DropdownMenuItem>
-            <DropdownMenuItem
-              onClick={() => changeLanguage("en")}
-              className={i18n.language === "en" ? "bg-muted" : ""}
-            >
-              {t("languageSelector.en")}
-            </DropdownMenuItem>
-          </DropdownMenuContent>
-        </DropdownMenu> */}
-
-        {/* Menu mobile */}
-        {/* <div className="md:hidden">
-          <DropdownMenu>
-            <DropdownMenuTrigger asChild>
-              <Button variant="ghost" size="icon">
-                <Menu size={22} />
-              </Button>
-            </DropdownMenuTrigger>
-            <DropdownMenuContent align="end">
-              <DropdownMenuItem asChild>
-                <Link to="/fronts">{t("navigation.fronts")}</Link>
-              </DropdownMenuItem>
-              <DropdownMenuItem asChild>
-                <Link to="/about">{t("navigation.about")}</Link>
-              </DropdownMenuItem>
-              <DropdownMenuItem asChild>
-                <Link to="/events">{t("navigation.events")}</Link>
-              </DropdownMenuItem>
-              <DropdownMenuItem asChild>
-                <Link to="/learn">{t("navigation.learn")}</Link>
-              </DropdownMenuItem>
-              <DropdownMenuItem asChild>
-                <Link to="/contact">{t("navigation.contact")}</Link>
-              </DropdownMenuItem>
-            </DropdownMenuContent>
-          </DropdownMenu>
-        </div>
-      </div> */}
     </header>
   );
 }

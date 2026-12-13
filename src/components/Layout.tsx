@@ -18,7 +18,8 @@ export function Layout({ children }: LayoutRouteProps) {
     const previousOverflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     const finish = () => setIntro(false);
-    // Two seconds of opening plus the 500 ms content reveal = 2.5 seconds.
+
+    // Abertura de dois segundos
     const timer = window.setTimeout(finish, 2000);
     const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
     const onMotionChange = () => { if (motion.matches) finish(); };

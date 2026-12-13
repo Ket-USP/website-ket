@@ -1,6 +1,5 @@
 import { useEffect, useRef } from "react";
 
-/** Integrating the decaying speed keeps the wave continuous as it slows. */
 export function WaveBackground() {
   const canvasRef = useRef<HTMLCanvasElement>(null);
 
@@ -80,8 +79,8 @@ export function WaveBackground() {
         context.globalAlpha = 0.025 + 0.045 * settling;
         context.fill();
       }
+
       context.globalAlpha = 1;
-      // The same darkening and upper-half mask as the static CSS fallback.
       context.fillStyle = "rgb(0 0 4 / 35%)";
       context.fillRect(0, 0, width, height);
       const mask = context.createLinearGradient(0, 0, 0, height);

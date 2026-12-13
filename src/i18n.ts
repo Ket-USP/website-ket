@@ -17,7 +17,7 @@ void i18n.use(initReactI18next).init({
   interpolation: { escapeValue: false },
   resources: {
     pt: { common: {
-      navigation: { projects: "Projetos", talks: "Palestras", classes: "Aulas", about: "Sobre", contact: "Contato" },
+      navigation: { projects: "Projetos", teaching: "Ensino", about: "Sobre", contact: "Contato" },
       languageSelector: { label: "Selecionar idioma", pt: "Português", en: "English" },
       footer: "Footer do KET",
       scroll: "Rolagem da página",
@@ -28,7 +28,7 @@ void i18n.use(initReactI18next).init({
       contactMethods: { email: "E-mail", youtube: "YouTube", instagram: "Instagram" },
     }, about: {
       title: "Sobre o grupo",
-      advisor: "Orientadora",
+      advisor: "Orientadoras",
       advisorName: "Nome da orientadora",
       members: "Membros do grupo",
       memberName: "Nome do membro {{number}}",
@@ -38,8 +38,9 @@ void i18n.use(initReactI18next).init({
       profile: "Perfil acadêmico",
       profilePlaceholder: "Link do perfil acadêmico",
     } },
+
     en: { common: {
-      navigation: { projects: "Projects", talks: "Talks", classes: "Classes", about: "About", contact: "Contact" },
+      navigation: { projects: "Projects", teaching: "Teaching", about: "About", contact: "Contact" },
       languageSelector: { label: "Select language", pt: "Português", en: "English" },
       footer: "KET footer",
       scroll: "Page scroll",
@@ -50,7 +51,7 @@ void i18n.use(initReactI18next).init({
       contactMethods: { email: "Email", youtube: "YouTube", instagram: "Instagram" },
     }, about: {
       title: "About the group",
-      advisor: "Advisor",
+      advisor: "Advisors",
       advisorName: "Advisor name",
       members: "Group members",
       memberName: "Member name {{number}}",

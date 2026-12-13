@@ -1,12 +1,12 @@
 import { MemberCard } from "./MemberCard";
 import type { MemberProfile } from "./MemberCard";
 
-interface MembersSectionProps {
+interface MembersSection {
   title: string;
   members: MemberProfile[];
 }
 
-export function MembersSection({ title, members }: MembersSectionProps) {
+export function MembersSection({ title, members }: MembersSection) {
   return (
     <section aria-labelledby="members-title">
       <h2 id="members-title" className="mb-6 text-3xl font-semibold">{title}</h2>
