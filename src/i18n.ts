@@ -26,6 +26,8 @@ void i18n.use(initReactI18next).init({
       description: "Entre em contato com o KET e acompanhe nossas redes sociais.",
       callToAction: "Vamos conversar!",
       contactMethods: { email: "E-mail", youtube: "YouTube", instagram: "Instagram" },
+    }, teaching: {
+      title: "Ensino", description: "Conheça os cursos e as palestras do grupo.", courses: "Cursos", talks: "Palestras", emptyCourses: "Nenhum curso disponível no momento.", emptyTalks: "Nenhuma palestra disponível no momento.", view: "Acessar material",
     }, about: {
       title: "Sobre o grupo",
       advisor: "Orientadoras",
@@ -49,6 +51,8 @@ void i18n.use(initReactI18next).init({
       description: "Get in touch with KET and follow us on social media.",
       callToAction: "Let's talk!",
       contactMethods: { email: "Email", youtube: "YouTube", instagram: "Instagram" },
+    }, teaching: {
+      title: "Teaching", description: "Explore the group's courses and talks.", courses: "Courses", talks: "Talks", emptyCourses: "No courses available at the moment.", emptyTalks: "No talks available at the moment.", view: "View material",
     }, about: {
       title: "About the group",
       advisor: "Advisors",

@@ -44,7 +44,7 @@ export function Layout({ children }: LayoutRouteProps) {
       <div className="site-content pr-[14px]" inert={intro} aria-hidden={intro}>
       <div className="flex min-h-screen flex-col">
         <Header />
-        <main id="page-content" className="min-h-screen min-h-dvh shrink-0 pt-20">{children}</main>
+        <main id="page-content" className="min-h-screen min-h-dvh shrink-0 pt-20"><div className={`mx-auto w-full space-y-14 px-4 pt-5 pb-8 ${pathname === "/contato" ? "max-w-4xl md:px-8" : "max-w-[1440px] md:px-6"}`}>{children}</div></main>
         <Footer />
       </div>
       <Slider />
