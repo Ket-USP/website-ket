@@ -10,7 +10,7 @@ export function Header() {
   return (
     <header className="backdrop-blur-md fixed w-full top-0 z-50">
       {/* Menu desktop */}
-      <div className="hidden md:flex items-center justify-evenly">
+      <div className="hidden lg:flex items-center justify-evenly">
         <NavLink href="/" isActive={location.pathname === "/"} className="brand-link">
           <img
             src={KetLogoTitle}
@@ -37,7 +37,7 @@ export function Header() {
 
       </div>
 
-      <div className="flex h-[70px] items-center justify-between bg-black/80 px-4 md:hidden">
+      <div className="flex h-[70px] items-center justify-between bg-black/80 px-4 lg:hidden">
         <Link to="/" aria-label="KET">
           <img src={KetLogoTitle} alt="KET USP Logo" className="brand-logo h-[54px] w-auto" />
         </Link>

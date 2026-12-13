@@ -21,6 +21,13 @@ void i18n.use(initReactI18next).init({
       languageSelector: { label: "Selecionar idioma", pt: "Português", en: "English" },
       footer: "Footer do KET",
       scroll: "Rolagem da página",
+    }, home: {
+      introduction: "Somos um grupo dos institutos ICMC-USP e IFSC-USP, voltado ao aprendizado e à divulgação de temas relacionados à computação quântica. Para ensinar e melhorar nosso aprendizado, criamos aulas, palestras e grupos de estudo, buscando sempre divulgar informação da melhor forma possível.",
+      groupPhoto: "Foto dos membros do grupo",
+      whatWeDo: "O que fazemos",
+      activities: "Organizamos aulas, palestras e grupos de estudo para aprender e divulgar conhecimentos sobre computação quântica.",
+      learn: "Aprenda conosco", viewClasses: "Ver aulas", interested: "Interessado?",
+      news: "Fique de olho para mais novidades e processos seletivos.",
     }, contact: {
       title: "Contato",
       description: "Entre em contato com o KET e acompanhe nossas redes sociais.",
@@ -46,6 +53,13 @@ void i18n.use(initReactI18next).init({
       languageSelector: { label: "Select language", pt: "Português", en: "English" },
       footer: "KET footer",
       scroll: "Page scroll",
+    }, home: {
+      introduction: "We are a group from ICMC-USP and IFSC-USP dedicated to learning and sharing knowledge about quantum computing. We organize classes, talks and study groups to teach, learn and share information.",
+      groupPhoto: "Photo of the group members",
+      whatWeDo: "What we do",
+      activities: "We organize classes, talks and study groups to learn and share knowledge about quantum computing.",
+      learn: "Learn with us", viewClasses: "View classes", interested: "Interested?",
+      news: "Stay tuned for news and upcoming selection processes.",
     }, contact: {
       title: "Contact",
       description: "Get in touch with KET and follow us on social media.",

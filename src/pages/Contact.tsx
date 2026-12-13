@@ -39,14 +39,14 @@ const Contact = () => {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+          <div className="grid grid-cols-1 lg:grid-cols-4 gap-8">
             {contactMethods.map((method) => (
               <a
                 key={method.title}
                 href={method.href}
                 target={method.href.startsWith("https:") ? "_blank" : undefined}
                 rel={method.href.startsWith("https:") ? "noopener noreferrer" : undefined}
-                className="block rounded-lg md:col-span-2 md:last:col-start-2 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+                className="block rounded-lg lg:col-span-2 lg:last:col-start-2 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
               >
                 <div className="flex flex-col items-center p-8 bg-card/80 backdrop-blur-sm rounded-lg border border-border hover:border-primary transition-colors">
                   <method.icon size={40} className="mb-4 text-white" aria-hidden="true" />

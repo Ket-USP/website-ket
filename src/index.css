@@ -200,7 +200,7 @@ body::-webkit-scrollbar {
   outline-offset: -4px;
 }
 
-@media (width < 768px) {
+@media (width < 1024px) {
   .language-selector {
     flex: 0 0 70px;
   }
