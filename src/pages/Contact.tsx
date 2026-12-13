@@ -6,12 +6,6 @@ const Contact = () => {
 
   const contactMethods = [
     {
-      title: t("contactMethods.email"),
-      description: "ket@icmc.usp.br",
-      icon: FaEnvelope,
-      href: "mailto:ket@icmc.usp.br",
-    },
-    {
       title: t("contactMethods.youtube"),
       description: "@KetUSP",
       icon: FaYoutube,
@@ -40,6 +34,11 @@ const Contact = () => {
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-4 gap-8">
+            <div className="flex flex-col items-center rounded-lg border border-border bg-card/80 p-8 backdrop-blur-sm lg:col-span-2">
+              <FaEnvelope size={40} className="mb-4 text-white" aria-hidden="true" />
+              <h3 className="mb-2 text-xl font-semibold">{t("contactMethods.email")}</h3>
+              <img src="/images/contato-email.png" alt={t("emailImageAlt")} className="h-auto w-44 max-w-full" />
+            </div>
             {contactMethods.map((method) => (
               <a
                 key={method.title}

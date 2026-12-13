@@ -26,7 +26,7 @@ export function LanguageSelector() {
   return (
     <div
       ref={rootRef}
-      className="language-selector"
+      className="relative shrink-0 basis-[48px] text-white lg:basis-[max(48px,calc((100%_-_48px)/25))]"
       onBlur={(event) => {
         if (!event.currentTarget.contains(event.relatedTarget)) setOpen(false);
       }}
@@ -40,7 +40,7 @@ export function LanguageSelector() {
       <button
         ref={buttonRef}
         type="button"
-        className="language-trigger"
+        className="flex h-12 w-full cursor-pointer items-center justify-center border border-white/60 bg-transparent text-inherit focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-white lg:h-[70px]"
         aria-label={t("languageSelector.label")}
         aria-haspopup="menu"
         aria-expanded={open}
@@ -53,7 +53,7 @@ export function LanguageSelector() {
           }
         }}
       >
-      <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
+      <svg aria-hidden="true" className="h-[26px] w-[26px] shrink-0 lg:h-8 lg:w-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
         <circle cx="12" cy="12" r="9" />
         <ellipse cx="12" cy="12" rx="4" ry="9" />
         <path d="M3 12h18" />
@@ -62,7 +62,7 @@ export function LanguageSelector() {
       {open && (
         <div
           id={menuId}
-          className="language-dropdown"
+          className="absolute top-full right-0 w-[170px] border border-white/35 bg-[var(--preto)] p-1.5 shadow-[0_10px_24px_rgb(0_0_0/40%)]"
           role="menu"
           aria-label={t("languageSelector.label")}
           onKeyDown={(event) => {
@@ -83,6 +83,7 @@ export function LanguageSelector() {
               key={language}
               type="button"
               role="menuitemradio"
+              className="flex w-full cursor-pointer items-center justify-between p-3 text-base text-inherit hover:bg-[var(--azul)] focus-visible:bg-[var(--azul)] focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-white aria-checked:bg-[var(--azul)]"
               aria-checked={i18n.resolvedLanguage === language}
               onClick={() => {
                 void i18n.changeLanguage(language);
@@ -90,7 +91,6 @@ export function LanguageSelector() {
               }}
             >
               {t(`languageSelector.${language}`)}
-              <span aria-hidden="true">{i18n.resolvedLanguage === language ? "✓" : ""}</span>
             </button>
           ))}
         </div>

@@ -5,8 +5,18 @@ export function Footer() {
   const { t } = useTranslation("common");
 
   return (
-    <footer className="bg-background/80 backdrop-blur-md py-12 mt-5">
-        <p>{t("footer")}</p>
+    <footer className="bg-[linear-gradient(to_bottom,transparent,rgba(0,0,4,0.5)),linear-gradient(to_right,#80601a_0%,#783842_14%,#431b46_40%,#371740_65%,#522044_100%)] py-4 gap-3 px-12 flex flex-col text-white">
+        <div className="flex flex-wrap items-center gap-2">
+          <span className="font-bold text-white/90">{t("footerContact")}</span>
+          <img src="/images/contato-email.png" alt={t("contact:emailImageAlt")} className="h-auto w-40 max-w-full" />
+        </div>
+        <div className="flex justify-between">
+          <span className="font-semibold text-white/90">© 2026 Ket — ICMC USP | IFSC - USP</span>
+          <div>
+            <span>{t("footer")}</span>
+            <a href="https://github.com/reckatt"> Reckat</a>
+          </div>
+        </div>
     </footer>
   );
 }

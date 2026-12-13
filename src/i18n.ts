@@ -19,7 +19,8 @@ void i18n.use(initReactI18next).init({
     pt: { common: {
       navigation: { label: "Navegação principal", projects: "Projetos", teaching: "Ensino", about: "Sobre", news: "Notícias" ,contact: "Contato" },
       languageSelector: { label: "Selecionar idioma", pt: "Português", en: "English" },
-      footer: "Footer do KET",
+      footer: "Desenvolvido por -",
+      footerContact: "Dúvidas? Entre em contato:",
       scroll: "Rolagem da página",
     }, home: {
       introduction: "Somos um grupo dos institutos ICMC-USP e IFSC-USP, voltado ao aprendizado e à divulgação de temas relacionados à computação quântica. Para ensinar e melhorar nosso aprendizado, criamos aulas, palestras e grupos de estudo, buscando sempre divulgar informação da melhor forma possível.",
@@ -29,6 +30,7 @@ void i18n.use(initReactI18next).init({
       learn: "Aprenda conosco", viewClasses: "Ver aulas", interested: "Interessado?",
       news: "Fique de olho para mais novidades e processos seletivos.",
     }, contact: {
+      emailImageAlt: "Endereço de e-mail do grupo exibido na imagem",
       title: "Contato",
       description: "Entre em contato com o KET e acompanhe nossas redes sociais.",
       callToAction: "Vamos conversar!",
@@ -72,7 +74,8 @@ void i18n.use(initReactI18next).init({
     en: { common: {
       navigation: { label: "Main navigation", projects: "Projects", teaching: "Teaching", about: "About", news: "News",contact: "Contact" },
       languageSelector: { label: "Select language", pt: "Português", en: "English" },
-      footer: "KET footer",
+      footer: "Developed by -",
+      footerContact: "Questions? Contact us:",
       scroll: "Page scroll",
     }, home: {
       introduction: "We are a group from ICMC-USP and IFSC-USP dedicated to learning and sharing knowledge about quantum computing. We organize classes, talks and study groups to teach, learn and share information.",
@@ -82,6 +85,7 @@ void i18n.use(initReactI18next).init({
       learn: "Learn with us", viewClasses: "View classes", interested: "Interested?",
       news: "Stay tuned for news and upcoming selection processes.",
     }, contact: {
+      emailImageAlt: "Group email address shown in the image",
       title: "Contact",
       description: "Get in touch with KET and follow us on social media.",
       callToAction: "Let's talk!",
