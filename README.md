@@ -8,6 +8,7 @@ Base do site em React, TypeScript e Vite.
 npm install
 npm run dev
 ```
+A fonte utilizada é a Boni Moda
 
 ## Verificações
 

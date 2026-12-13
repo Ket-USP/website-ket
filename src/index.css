@@ -1,16 +1,7 @@
 @import "tailwindcss";
 
-@font-face {
-  font-family: 'Bauer Bodoni Std';
-  src: url('path-to-your-font/BauerBodoniStd-Roman.woff') format('woff'),
-       url('path-to-your-font/BauerBodoniStd-Roman.otf') format('opentype');
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap;
-}
-
 :root {
-  font-family: "Bauer Bodoni", "Bodoni", serif;
+  font-family: "Bodoni Moda", serif;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
